@@ -1,0 +1,17 @@
+# Nunca subir esses arquivos
+.env
+
+# Pastas que não precisam ir pro GitHub
+Logs/
+Imagens/
+__pycache__/
+*.pyc
+
+# Arquivo pesado e pessoal
+Base_Contatos.xlsx
+
+# Configurações do Windows/IDE
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

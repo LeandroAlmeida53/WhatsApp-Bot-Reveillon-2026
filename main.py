@@ -16,7 +16,7 @@ IMG_PATH = os.getenv("IMG_PATH")
 LOG_PATH = os.getenv("LOG_PATH")
 CLIENTS_FILE = os.getenv("CLIENTS_FILE")
 
-# Verifica se carregou (evita erro bobo)
+# Verifica se carregou
 if not all([IMG_PATH, LOG_PATH, CLIENTS_FILE]):
     print("ERRO: Configure o arquivo .env corretamente!")
     exit()
@@ -102,7 +102,7 @@ Poltronas disponíveis: de 25 a 34 (andar superior – executivo)
 {f}
 {d}"""
 
-# logs simples em txt (muito mais humano)
+# logs simples em txt
 def grava_log(texto):
     with open(os.path.join(LOG_PATH, f"log_{timestamp}.txt"), "a", encoding="utf-8") as f:
         f.write(f"[{datetime.now().strftime('%H:%M:%S')}] {texto}\n")
